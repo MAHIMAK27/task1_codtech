@@ -3,7 +3,7 @@ import requests
 import pandas as pd
 import matplotlib.pyplot as plt
 
-API_KEY = "4064e48d1085a0ba71c5b09d4ea4353d"
+API_KEY = ""
 
 st.title("🌦 Weather Dashboard")
 
